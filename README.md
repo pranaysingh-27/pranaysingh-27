@@ -12,13 +12,6 @@
 <ul>
   <li>I’m an <strong>AI Automation Specialist</strong></li>
   
-  <li>
-    <strong>Portfolio Website:</strong><br />
-    <a href="https://codebasics.io/portfolio/Pranay-Singh" target="_blank">
-      https://codebasics.io/portfolio/Pranay-Singh
-    </a>
-  </li>
-  
 <li>
   <strong>Skills:</strong><br />
   | N8N | Make.com | APIs | Webhooks | Python |<br /> 
