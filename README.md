@@ -14,7 +14,7 @@
   
 <li>
   <strong>Skills:</strong><br />
-  | N8N | Lovable | Supabase | APIs | Webhooks | Python |<br /> 
+  | N8N | Lovable | Supabase | APIs | Webhooks | Claude Code | Python |<br /> 
   | Workflow Automation | Tasks, CRM, Data Automation |<br />
   | Web Apps | Automated Dashboards | Internal tools |<br />
   | AI Agents | Multi-Agent Systems (MAS) |<br /> 
