@@ -14,8 +14,9 @@
   
 <li>
   <strong>Skills:</strong><br />
-  | N8N | Make.com | APIs | Webhooks | Python |<br /> 
-  | Workflow Automation | Tasks, CRM, Data Automation |<br /> 
+  | N8N | Lovable | Supabase | APIs | Webhooks | Python |<br /> 
+  | Workflow Automation | Tasks, CRM, Data Automation |<br />
+  | Web Apps | Automated Dashboards | Internal tools |<br />
   | AI Agents | Multi-Agent Systems (MAS) |<br /> 
   | RPA | BPA |
 </li>
